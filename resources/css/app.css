@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Bootstrap uses `.collapse` for navbars/dropdowns; Tailwind also ships a
+   `.collapse` utility that sets `visibility: collapse`. Keep Bootstrap's
+   collapse components visible so the navbar and category menu can render. */
+.collapse,
+.collapsing {
+    visibility: visible;
+}
