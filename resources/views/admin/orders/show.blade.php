@@ -18,7 +18,7 @@
                 </div>
                 <div class="col-md-4 mb-3">
                     <h6>Total</h6>
-                    <p class="h5 mb-0">${{ number_format($order->total_price, 2) }}</p>
+                    <p class="h5 mb-0">₹{{ number_format($order->total_price, 2) }}</p>
                     <small>Payment: {{ strtoupper($order->payment ?? 'N/A') }}</small>
                 </div>
                 <div class="col-md-4 mb-3">
@@ -66,9 +66,9 @@
                         <td>{{ $item->product?->name }}</td>
                         <td>{{ $item->product?->category?->name }}</td>
                         <td>{{ $item->product?->category_id ? '#' . $item->product->category_id : '-' }}</td>
-                        <td>${{ number_format($item->price, 2) }}</td>
+                        <td>₹{{ number_format($item->price, 2) }}</td>
                         <td>{{ $item->quantity }}</td>
-                        <td>${{ number_format($item->price * $item->quantity, 2) }}</td>
+                        <td>₹{{ number_format($item->price * $item->quantity, 2) }}</td>
                     </tr>
                 @endforeach
             </tbody>

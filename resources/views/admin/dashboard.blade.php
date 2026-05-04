@@ -74,8 +74,8 @@
                             @forelse($latestOrders as $order)
                                 <tr>
                                     <td>#{{ $order->id }}</td>
-                                    <td>{{ $order->user?->name ?? $order->first_name }}</td>
-                                    <td>${{ number_format($order->total_price, 2) }}</td>
+                                    <td>{{ $order->first_name }} {{ $order->last_name }}</td>
+                                    <td>₹{{ number_format($order->total_price, 2) }}</td>
                                     <td><span class="badge badge-info">{{ ucfirst($order->status) }}</span></td>
                                     <td><a href="{{ route('admin.orders.show', $order) }}" class="btn btn-sm btn-secondary">View</a></td>
                                 </tr>
@@ -100,7 +100,7 @@
                     <div class="d-flex align-items-center justify-content-between border-bottom py-2">
                         <div>
                             <strong>{{ $product->name }}</strong>
-                            <div class="text-muted small">{{ $product->category?->name }} | ${{ number_format($product->price, 2) }}</div>
+                            <div class="text-muted small">{{ $product->category?->name }} | ₹{{ number_format($product->price, 2) }}</div>
                         </div>
                         <a href="{{ route('admin.products.edit', $product) }}" class="btn btn-sm btn-outline-secondary">Edit</a>
                     </div>

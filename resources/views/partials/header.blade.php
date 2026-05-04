@@ -34,8 +34,9 @@
         </div>
         <div class="row align-items-center py-3 px-xl-5">
             <div class="col-lg-3 d-none d-lg-block">
-                <a href="{{ route('home') }}" class="text-decoration-none">
-                    <h1 class="m-0 display-5 font-weight-semi-bold"><span class="text-primary font-weight-bold border px-3 mr-1">E</span>Shopper</h1>
+                <a href="{{ route('home') }}" class="brand-logo text-decoration-none">
+                    <span class="brand-mark">M</span>
+                    <span class="brand-text">Mynah <small>Boutique</small></span>
                 </a>
             </div>
             <div class="col-lg-6 col-6 text-left">
@@ -74,32 +75,29 @@
                     <i class="fa fa-angle-down text-dark"></i>
                 </a>
                 <nav class="collapse show navbar navbar-vertical navbar-light align-items-start p-0 border border-top-0 border-bottom-0" id="navbar-vertical">
-                    <div class="navbar-nav w-100 overflow-hidden" style="height: 410px">
+                    <div class="navbar-nav w-100 category-scroll" style="height: 410px">
                         <div class="nav-item dropdown">
                             <a href="#" class="nav-link" data-toggle="dropdown">Dress Categories <i class="fa fa-angle-down float-right mt-1"></i></a>
                             <div class="dropdown-menu position-absolute bg-secondary border-0 rounded-0 w-100 m-0">
-                                <a href="{{ route('shop') }}" class="dropdown-item">Kurti's Dresses</a>
-                                <a href="{{ route('shop') }}" class="dropdown-item">Kurti Pant's</a>
-                                <a href="{{ route('shop') }}" class="dropdown-item">Tussar</a>
+                                <a href="{{ route('shop', ['category' => 9]) }}" class="dropdown-item">Kurti's Dresses</a>
+                                <a href="{{ route('shop', ['category' => 10]) }}" class="dropdown-item">Kurti Pant's</a>
+                                <a href="{{ route('shop', ['category' => 11]) }}" class="dropdown-item">Tussar</a>
                             </div>
                         </div>
-                        <a href="{{ route('shop') }}" class="nav-item nav-link">Banarasi</a>
-                        <a href="{{ route('shop') }}" class="nav-item nav-link">Chanderi</a>
-                        <a href="{{ route('shop') }}" class="nav-item nav-link">Fabrics</a>
-                        <a href="{{ route('shop') }}" class="nav-item nav-link">Fancy</a>
-                        <a href="{{ route('shop') }}" class="nav-item nav-link">Gadwal</a>
-                        <a href="{{ route('shop') }}" class="nav-item nav-link">Kalamkari</a>
-                        <a href="{{ route('shop') }}" class="nav-item nav-link">Kanjivaram</a>
-                        <a href="{{ route('shop') }}" class="nav-item nav-link">Lehenga</a>
-                        <a href="{{ route('shop') }}" class="nav-item nav-link">Mangalagiri</a>
+                        <a href="{{ route('shop', ['category' => 1]) }}" class="nav-item nav-link">Banarasi</a>
+                        <a href="{{ route('shop', ['category' => 12]) }}" class="nav-item nav-link">Chanderi</a>
+                        <a href="{{ route('shop', ['category' => 2]) }}" class="nav-item nav-link">Fabrics</a>
+                        <a href="{{ route('shop', ['category' => 3]) }}" class="nav-item nav-link">Fancy</a>
+                        <a href="{{ route('shop', ['category' => 4]) }}" class="nav-item nav-link">Gadwal</a>
+                        <a href="{{ route('shop', ['category' => 5]) }}" class="nav-item nav-link">Kalamkari</a>
+                        <a href="{{ route('shop', ['category' => 6]) }}" class="nav-item nav-link">Kanjivaram</a>
+                        <a href="{{ route('shop', ['category' => 7]) }}" class="nav-item nav-link">Lehenga</a>
+                        <a href="{{ route('shop', ['category' => 8]) }}" class="nav-item nav-link">Mangalagiri</a>
                     </div>
                 </nav>
             </div>
             <div class="col-lg-9">
                 <nav class="navbar navbar-expand-lg bg-light navbar-light py-3 py-lg-0 px-0">
-                    <a href="{{ route('home') }}" class="text-decoration-none d-block d-lg-none">
-                        <h1 class="m-0 display-5 font-weight-semi-bold"><span class="text-primary font-weight-bold border px-3 mr-1">E</span>Shopper</h1>
-                    </a>
                     <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse">
                         <span class="navbar-toggler-icon"></span>
                     </button>

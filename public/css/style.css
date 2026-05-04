@@ -9582,3 +9582,319 @@ a.text-dark:hover, a.text-dark:focus {
     transform: translateY(-15px);
   }
 }
+
+/* Mynah UI polish */
+body {
+  color: #4f4a45;
+  background: linear-gradient(180deg, #fff8f3 0, #fffaf7 260px, #ffffff 620px);
+}
+
+a,
+.text-primary {
+  color: #b86b4b !important;
+}
+
+a:hover,
+.navbar-light .navbar-nav .nav-link:hover,
+.navbar-light .navbar-nav .nav-link.active,
+.product-item .btn:hover {
+  color: #7f3f2a !important;
+}
+
+.bg-primary,
+.btn-primary {
+  background-color: #b86b4b !important;
+}
+
+.btn-primary {
+  border-color: #b86b4b !important;
+  color: #fff !important;
+}
+
+.btn-primary:hover {
+  background-color: #7f3f2a !important;
+  border-color: #7f3f2a !important;
+  color: #fff !important;
+}
+
+.back-to-top,
+.back-to-top:hover,
+.back-to-top i {
+  color: #fff !important;
+}
+
+.bg-secondary {
+  background-color: #f7eadf !important;
+}
+
+.container-fluid > .row.bg-secondary.py-2 {
+  background: linear-gradient(90deg, #2f2722 0, #7f3f2a 42%, #b86b4b 100%) !important;
+  color: #fff8f3;
+}
+
+.container-fluid > .row.bg-secondary.py-2 a,
+.container-fluid > .row.bg-secondary.py-2 .text-dark,
+.container-fluid > .row.bg-secondary.py-2 .text-muted {
+  color: #fff8f3 !important;
+}
+
+.container-fluid > .row.bg-secondary.py-2 a:hover {
+  color: #f1cdb9 !important;
+}
+
+.container-fluid > .row.align-items-center.py-3 {
+  background: radial-gradient(circle at 12% 20%, rgba(184, 107, 75, .12), transparent 30%),
+              linear-gradient(90deg, #fffaf7 0, #f9efe8 48%, #fff7f1 100%);
+  border-bottom: 1px solid rgba(127, 63, 42, .12);
+}
+
+.container-fluid.mb-5 > .row.border-top {
+  border-top: 0 !important;
+  background: linear-gradient(90deg, #f3e2d8 0, #fffaf7 27%, #ffffff 100%);
+  box-shadow: 0 16px 34px rgba(47, 39, 34, .08);
+}
+
+.navbar.bg-light {
+  background: rgba(255, 250, 247, .94) !important;
+}
+
+.text-dark,
+h1, h2, h3, h4, h5, h6 {
+  color: #2f2722 !important;
+}
+
+.brand-logo {
+  display: inline-flex !important;
+  align-items: center;
+  gap: 12px;
+  color: #2f2722 !important;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.brand-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 54px;
+  height: 54px;
+  border-radius: 18px 18px 18px 4px;
+  color: #fffaf7;
+  background: linear-gradient(135deg, #7f3f2a, #b86b4b 58%, #d9b49d);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 2rem;
+  font-weight: 700;
+  box-shadow: 0 10px 22px rgba(127, 63, 42, .22);
+}
+
+.brand-text {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 3px;
+  color: #2f2722;
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+.brand-text small {
+  color: #b86b4b;
+  font-size: .72rem;
+  font-weight: 600;
+  letter-spacing: .16rem;
+  text-transform: uppercase;
+}
+
+.input-group .form-control {
+  border-color: #efd9cc;
+  background: #fff;
+  box-shadow: 0 8px 22px rgba(47, 39, 34, .05);
+}
+
+.input-group .input-group-text {
+  border-color: #efd9cc;
+  background: #fff8f3 !important;
+}
+
+.btn.border {
+  border-color: #efd9cc !important;
+  background: #fff8f3;
+  box-shadow: 0 8px 18px rgba(47, 39, 34, .05);
+}
+
+.btn.border:hover {
+  background: #f7eadf;
+  border-color: #d9b49d !important;
+}
+
+.footer-brand {
+  display: inline-flex !important;
+}
+
+.navbar-vertical.navbar-light .navbar-nav .nav-link,
+.dropdown-item {
+  color: #3c332e;
+}
+
+.navbar-vertical {
+  background: #fffaf7 !important;
+}
+
+.navbar-vertical.navbar-light .navbar-nav .nav-link {
+  border-bottom-color: #f0d8ca;
+}
+
+.navbar-vertical.navbar-light .navbar-nav .nav-link:hover,
+.dropdown-item:hover {
+  background: #fff8f3;
+  color: #b86b4b;
+}
+
+.category-scroll {
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: #b86b4b #f8efe8;
+}
+
+.category-scroll::-webkit-scrollbar {
+  width: 8px;
+}
+
+.category-scroll::-webkit-scrollbar-track {
+  background: #f8efe8;
+}
+
+.category-scroll::-webkit-scrollbar-thumb {
+  background: #b86b4b;
+  border-radius: 8px;
+}
+
+.category-scroll::-webkit-scrollbar-thumb:hover {
+  background: #7f3f2a;
+}
+
+.page-hero {
+  position: relative;
+  overflow: hidden;
+  background-position: center;
+  background-size: cover;
+}
+
+.page-hero::before {
+  position: absolute;
+  inset: 0;
+  content: "";
+  background: linear-gradient(90deg, rgba(47, 39, 34, .72), rgba(184, 107, 75, .34));
+}
+
+.page-hero > .d-flex {
+  position: relative;
+  z-index: 1;
+}
+
+.shop-hero {
+  background-image: url("../img/lehenga.jpeg");
+}
+
+.contact-hero {
+  background-image: url("../img/Kalamkari.jpeg");
+}
+
+.cart-hero {
+  background-image: url("../img/mangalagiri cotton saree.jpeg");
+}
+
+.checkout-hero {
+  background-image: url("../img/pure silk saree.jpeg");
+}
+
+.detail-hero {
+  background-image: url("../img/Gadwal silk saree.jpeg");
+}
+
+.dashboard-hero {
+  background-image: url("../img/tussar silk saree.jpeg");
+}
+
+.page-hero h1,
+.page-hero p,
+.page-hero a {
+  color: #fff !important;
+}
+
+.cat-item,
+.product-item {
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(47, 39, 34, .08);
+}
+
+.cat-item .cat-img,
+.product-item .product-img {
+  display: block;
+  width: 100%;
+  background: #f8efe8;
+}
+
+.cat-item .cat-img {
+  aspect-ratio: 4 / 3;
+}
+
+.product-item .product-img {
+  aspect-ratio: 3 / 4;
+}
+
+.cat-item .cat-img img,
+.product-item .product-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+#header-carousel img {
+  filter: saturate(1.08);
+}
+
+.carousel-caption {
+  background: linear-gradient(90deg, rgba(47, 39, 34, .72), rgba(47, 39, 34, .2));
+}
+
+.container-fluid.bg-secondary.text-dark.mt-5 {
+  background: #2f2722 !important;
+  color: #f8efe8 !important;
+}
+
+.container-fluid.bg-secondary.text-dark.mt-5 h5,
+.container-fluid.bg-secondary.text-dark.mt-5 .text-dark,
+.container-fluid.bg-secondary.text-dark.mt-5 a,
+.container-fluid.bg-secondary.text-dark.mt-5 p {
+  color: #f8efe8 !important;
+}
+
+.container-fluid.bg-secondary.text-dark.mt-5 a:hover {
+  color: #d9b49d !important;
+}
+
+@media (max-width: 575.98px) {
+  .brand-logo {
+    gap: 9px;
+  }
+
+  .brand-mark {
+    width: 42px;
+    height: 42px;
+    border-radius: 14px 14px 14px 4px;
+    font-size: 1.55rem;
+  }
+
+  .brand-text {
+    font-size: 1.35rem;
+  }
+
+  .brand-text small {
+    font-size: .58rem;
+    letter-spacing: .1rem;
+  }
+}

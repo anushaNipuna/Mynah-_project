@@ -5,7 +5,7 @@
 @section('content')
     @include('partials.header')
 
-    <div class="container-fluid bg-secondary mb-5">
+    <div class="container-fluid bg-secondary mb-5 page-hero detail-hero">
         <div class="d-flex flex-column align-items-center justify-content-center" style="min-height: 300px">
             <h1 class="font-weight-semi-bold text-uppercase mb-3">Shop Detail</h1>
             <div class="d-inline-flex">
@@ -29,7 +29,7 @@
             <div class="col-lg-7 pb-5">
                 <h3 class="font-weight-semi-bold">{{ $product->name }}</h3>
                 <p class="text-muted mb-2">{{ $product->category?->name }}</p>
-                <h3 class="font-weight-semi-bold mb-4">${{ number_format($product->price, 2) }}</h3>
+                <h3 class="font-weight-semi-bold mb-4">₹{{ number_format($product->price, 2) }}</h3>
                 <p class="mb-4">{{ $product->description }}</p>
 
                 <form method="POST" action="{{ route('cart.add', $product) }}" class="d-flex align-items-center mb-4 pt-2">
@@ -59,7 +59,7 @@
                             </div>
                             <div class="card-body border-left border-right text-center p-0 pt-4 pb-3">
                                 <h6 class="text-truncate mb-3">{{ $related->name }}</h6>
-                                <h6>${{ number_format($related->price, 2) }}</h6>
+                                <h6>₹{{ number_format($related->price, 2) }}</h6>
                             </div>
                             <div class="card-footer d-flex justify-content-between bg-light border">
                                 <a href="{{ route('product.detail', $related) }}" class="btn btn-sm text-dark p-0">

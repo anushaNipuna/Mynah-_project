@@ -28,7 +28,7 @@
                     <td>{{ $product->name }}</td>
                     <td>{{ $product->category?->name }}</td>
                     <td>{{ $product->category_id ? '#' . $product->category_id : '-' }}</td>
-                    <td>${{ number_format($product->price, 2) }}</td>
+                    <td>₹{{ number_format($product->price, 2) }}</td>
                     <td>
                         <a href="{{ route('admin.products.edit', $product) }}" class="btn btn-sm btn-secondary">Edit</a>
                         <form action="{{ route('admin.products.destroy', $product) }}" method="POST" class="d-inline-block" onsubmit="return confirm('Delete this product?');">

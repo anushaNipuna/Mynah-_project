@@ -25,8 +25,8 @@
                         <td>{{ $orders->firstItem() + $loop->index }}</td>
                         <td>#{{ $order->id }}</td>
                         <td>{{ $order->user_id ? '#' . $order->user_id : '-' }}</td>
-                        <td>{{ $order->user?->name }}<br><small>{{ $order->user?->email }}</small></td>
-                        <td>${{ number_format($order->total_price, 2) }}</td>
+                        <td>{{ $order->first_name }} {{ $order->last_name }}<br><small>{{ $order->email }}</small></td>
+                        <td>₹{{ number_format($order->total_price, 2) }}</td>
                         <td><span class="badge badge-primary">{{ ucfirst($order->status) }}</span></td>
                         <td>{{ $order->created_at->format('d M Y') }}</td>
                         <td>

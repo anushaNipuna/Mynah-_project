@@ -3,7 +3,7 @@
 @section('title', 'Dashboard')
 
 @section('content')
-    <div class="container-fluid bg-secondary mb-5">
+    <div class="container-fluid bg-secondary mb-5 page-hero dashboard-hero">
         <div class="d-flex flex-column align-items-center justify-content-center" style="min-height: 260px">
             <h1 class="font-weight-semi-bold text-uppercase mb-3">My Dashboard</h1>
             <div class="d-inline-flex">

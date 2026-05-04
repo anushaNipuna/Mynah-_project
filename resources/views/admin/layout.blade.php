@@ -3,7 +3,7 @@
 @section('content')
 <div class="admin-shell">
     <aside class="admin-sidebar">
-        <a href="{{ route('admin.dashboard') }}" class="admin-brand">Mynah Admin</a>
+        <a href="{{ route('admin.dashboard') }}" class="admin-brand">Mynah Boutique Admin</a>
 
         <nav class="admin-nav">
             <a href="{{ route('admin.dashboard') }}" class="{{ request()->routeIs('admin.dashboard') ? 'active' : '' }}">
@@ -68,14 +68,14 @@
     }
 
     .admin-sidebar {
-        background: #202337;
-        color: #fff;
+        background: #241f2f;
+        color: #fff !important;
         padding: 24px 18px;
     }
 
     .admin-brand {
         display: block;
-        color: #fff;
+        color: #fff !important;
         font-size: 24px;
         font-weight: 700;
         margin-bottom: 28px;
@@ -91,7 +91,7 @@
         display: flex;
         align-items: center;
         gap: 12px;
-        color: #cbd0e4;
+        color: #efe5dc !important;
         padding: 12px 14px;
         border-radius: 6px;
         margin-bottom: 6px;
@@ -100,8 +100,8 @@
 
     .admin-nav a.active,
     .admin-nav a:hover {
-        background: #2f8edb;
-        color: #fff;
+        background: #b86b4b;
+        color: #fff !important;
     }
 
     .admin-main {
@@ -130,16 +130,16 @@
 
     .admin-logout-btn {
         color: #fff;
-        background: #202337;
-        border: 1px solid #202337;
+        background: #241f2f;
+        border: 1px solid #241f2f;
         padding: 8px 16px;
         font-weight: 600;
     }
 
     .admin-logout-btn:hover {
         color: #fff;
-        background: #2f8edb;
-        border-color: #2f8edb;
+        background: #b86b4b;
+        border-color: #b86b4b;
     }
 
     .admin-stat,
@@ -162,7 +162,7 @@
         justify-content: center;
         border-radius: 50%;
         background: #edf6ff;
-        color: #2f8edb;
+        color: #b86b4b;
         margin-bottom: 20px;
     }
 
@@ -202,19 +202,19 @@
 
     .admin-main .btn-primary {
         color: #fff;
-        background: #2f8edb;
-        border-color: #2f8edb;
+        background: #b86b4b;
+        border-color: #b86b4b;
     }
 
     .admin-main .btn-primary:hover {
         color: #fff;
-        background: #1f75bd;
-        border-color: #1f75bd;
+        background: #7f3f2a;
+        border-color: #7f3f2a;
     }
 
     .admin-main .btn-secondary,
     .admin-main .btn-outline-secondary {
-        color: #202337;
+        color: #241f2f !important;
         background: #eef3fb;
         border-color: #9eacc0;
     }
@@ -222,8 +222,8 @@
     .admin-main .btn-secondary:hover,
     .admin-main .btn-outline-secondary:hover {
         color: #fff;
-        background: #202337;
-        border-color: #202337;
+        background: #241f2f;
+        border-color: #241f2f;
     }
 
     .admin-main .btn-danger {
@@ -276,8 +276,8 @@
 
     .admin-main .form-control:focus,
     .admin-main .custom-select:focus {
-        border-color: #2f8edb;
-        box-shadow: 0 0 0 0.15rem rgba(47, 142, 219, 0.18);
+        border-color: #b86b4b;
+        box-shadow: 0 0 0 0.15rem rgba(184, 107, 75, 0.18);
     }
 
     .admin-upload-box {

@@ -5,7 +5,7 @@
 @section('content')
     @include('partials.header')
 
-    <div class="container-fluid bg-secondary mb-5">
+    <div class="container-fluid bg-secondary mb-5 page-hero checkout-hero">
         <div class="d-flex flex-column align-items-center justify-content-center" style="min-height: 300px">
             <h1 class="font-weight-semi-bold text-uppercase mb-3">Checkout</h1>
             <div class="d-inline-flex">
@@ -78,7 +78,7 @@
                             @forelse($items as $item)
                                 <div class="d-flex justify-content-between">
                                     <p>{{ $item->product->name }} x {{ $item->quantity }}</p>
-                                    <p>${{ number_format($item->product->price * $item->quantity, 2) }}</p>
+                                    <p>₹{{ number_format($item->product->price * $item->quantity, 2) }}</p>
                                 </div>
                             @empty
                                 <p>Your cart is empty.</p>
@@ -86,17 +86,17 @@
                             <hr class="mt-0">
                             <div class="d-flex justify-content-between mb-3 pt-1">
                                 <h6 class="font-weight-medium">Subtotal</h6>
-                                <h6 class="font-weight-medium">${{ number_format($total, 2) }}</h6>
+                                <h6 class="font-weight-medium">₹{{ number_format($total, 2) }}</h6>
                             </div>
                             <div class="d-flex justify-content-between">
                                 <h6 class="font-weight-medium">Shipping</h6>
-                                <h6 class="font-weight-medium">$0.00</h6>
+                                <h6 class="font-weight-medium">₹0.00</h6>
                             </div>
                         </div>
                         <div class="card-footer border-secondary bg-transparent">
                             <div class="d-flex justify-content-between mt-2">
                                 <h5 class="font-weight-bold">Total</h5>
-                                <h5 class="font-weight-bold">${{ number_format($total, 2) }}</h5>
+                                <h5 class="font-weight-bold">₹{{ number_format($total, 2) }}</h5>
                             </div>
                         </div>
                     </div>

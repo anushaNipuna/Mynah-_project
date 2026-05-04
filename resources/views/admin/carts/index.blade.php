@@ -32,7 +32,7 @@
                         <td>{{ $item->product?->name }}</td>
                         <td>{{ $item->product?->category?->name }}</td>
                         <td>{{ $item->quantity }}</td>
-                        <td>${{ number_format(($item->product?->price ?? 0) * $item->quantity, 2) }}</td>
+                        <td>₹{{ number_format(($item->product?->price ?? 0) * $item->quantity, 2) }}</td>
                         <td>{{ $item->updated_at->diffForHumans() }}</td>
                     </tr>
                 @empty

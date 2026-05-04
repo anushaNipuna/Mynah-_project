@@ -8,7 +8,7 @@
     @include('partials.header')
 
     <!-- Page Header Start -->
-    <div class="container-fluid bg-secondary mb-5">
+    <div class="container-fluid bg-secondary mb-5 page-hero shop-hero">
         <div class="d-flex flex-column align-items-center justify-content-center" style="min-height: 300px">
             <h1 class="font-weight-semi-bold text-uppercase mb-3">Our Shop</h1>
             <div class="d-inline-flex">
@@ -80,8 +80,8 @@
                                 <div class="card-body border-left border-right text-center p-0 pt-4 pb-3">
                                     <h6 class="text-truncate mb-3">{{ $product->name }}</h6>
                                     <div class="d-flex justify-content-center">
-                                        <h6>${{ number_format($product->price, 2) }}</h6>
-                                        <h6 class="text-muted ml-2"><del>${{ number_format($product->price, 2) }}</del></h6>
+                                        <h6>₹{{ number_format($product->price, 2) }}</h6>
+                                        <h6 class="text-muted ml-2"><del>₹{{ number_format($product->price, 2) }}</del></h6>
                                     </div>
                                 </div>
                                 <div class="card-footer d-flex justify-content-between bg-light border">

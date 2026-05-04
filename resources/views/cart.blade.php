@@ -5,7 +5,7 @@
 @section('content')
     @include('partials.header')
 
-    <div class="container-fluid bg-secondary mb-5">
+    <div class="container-fluid bg-secondary mb-5 page-hero cart-hero">
         <div class="d-flex flex-column align-items-center justify-content-center" style="min-height: 300px">
             <h1 class="font-weight-semi-bold text-uppercase mb-3">Shopping Cart</h1>
             <div class="d-inline-flex">
@@ -45,11 +45,11 @@
                                             <img src="{{ asset('img/' . $item->product->image) }}" alt="{{ $item->product->name }}" style="width: 50px;">
                                             {{ $item->product->name }}
                                         </td>
-                                        <td class="align-middle">${{ number_format($item->product->price, 2) }}</td>
+                                        <td class="align-middle">₹{{ number_format($item->product->price, 2) }}</td>
                                         <td class="align-middle">
                                             <input type="number" min="0" name="quantities[{{ $item->id }}]" class="form-control form-control-sm bg-secondary text-center mx-auto" style="width: 90px;" value="{{ $item->quantity }}">
                                         </td>
-                                        <td class="align-middle">${{ number_format($item->quantity * $item->product->price, 2) }}</td>
+                                        <td class="align-middle">₹{{ number_format($item->quantity * $item->product->price, 2) }}</td>
                                         <td class="align-middle">
                                             <button form="remove-cart-{{ $item->id }}" class="btn btn-sm btn-primary"><i class="fa fa-times"></i></button>
                                         </td>
@@ -76,17 +76,17 @@
                     <div class="card-body">
                         <div class="d-flex justify-content-between mb-3 pt-1">
                             <h6 class="font-weight-medium">Subtotal</h6>
-                            <h6 class="font-weight-medium">${{ number_format($total, 2) }}</h6>
+                            <h6 class="font-weight-medium">₹{{ number_format($total, 2) }}</h6>
                         </div>
                         <div class="d-flex justify-content-between">
                             <h6 class="font-weight-medium">Shipping</h6>
-                            <h6 class="font-weight-medium">$0.00</h6>
+                            <h6 class="font-weight-medium">₹0.00</h6>
                         </div>
                     </div>
                     <div class="card-footer border-secondary bg-transparent">
                         <div class="d-flex justify-content-between mt-2">
                             <h5 class="font-weight-bold">Total</h5>
-                            <h5 class="font-weight-bold">${{ number_format($total, 2) }}</h5>
+                            <h5 class="font-weight-bold">₹{{ number_format($total, 2) }}</h5>
                         </div>
                         <a href="{{ route('checkout') }}" class="btn btn-block btn-primary my-3 py-3 {{ $items->isEmpty() ? 'disabled' : '' }}">Proceed To Checkout</a>
                     </div>

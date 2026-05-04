@@ -4,9 +4,10 @@
 @section('title', 'Home')
 
 @section('content')
+    @include('partials.header')
 
     <!-- Page Header Start -->
-    <div class="container-fluid bg-secondary mb-5">
+    <div class="container-fluid bg-secondary mb-5 page-hero contact-hero">
         <div class="d-flex flex-column align-items-center justify-content-center" style="min-height: 300px">
             <h1 class="font-weight-semi-bold text-uppercase mb-3">Contact Us</h1>
             <div class="d-inline-flex">
@@ -77,6 +78,7 @@
     </div>
     <!-- Contact End -->
 
+    @include('partials.footer')
 
     @endsection
     
